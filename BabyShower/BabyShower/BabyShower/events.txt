@@ -1,0 +1,3 @@
+E001|Baby's Full Month|H002|Alice Tan|012-3456789|2025-08-20|12:00|17:00|"Botanical Garden Pavilion"|Completed
+E002|Annual Dinner|H003|Johnny Lim|011-33498747|2025-08-24|18:00|23:00|"Serene Sky Rooftop"|Pending
+E003|Mr Soong's Son Birthday|H004|Soong Wai Soon|010-4687181|2025-08-30|18:00|23:00|"Rose Garden Banquet Hall"|Pending

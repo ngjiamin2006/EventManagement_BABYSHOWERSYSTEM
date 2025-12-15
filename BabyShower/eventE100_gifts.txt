@@ -1,0 +1,28 @@
+E100|Baby Stroller|Neutral|Furniture|500|1
+E100|Baby Crib|Neutral|Furniture|350|0
+E100|High Chair|Neutral|Furniture|280|0
+E100|Car Seat|Neutral|Furniture|450|0
+E100|Diaper Bag|Neutral|Essential|200|0
+E100|Feeding Bottle Set|Neutral|Essential|90|0
+E100|Pacifier Set|Neutral|Essential|40|0
+E100|Diaper Pack (100pcs)|Neutral|Essential|150|0
+E100|Baby Shampoo & Soap Set|Neutral|Essential|70|0
+E100|Baby Blanket (Yellow)|Neutral|Clothes|100|0
+E100|Play Mat|Neutral|Toy|120|0
+E100|Baby Carrier|Neutral|Furniture|220|0
+E100|Pink Dress|Girl|Clothes|150|0
+E100|Baby Shoes (Pink)|Girl|Clothes|90|0
+E100|Princess Onesie|Girl|Clothes|110|0
+E100|Hairband Set|Girl|Clothes|60|0
+E100|Teddy Bear|Girl|Toy|80|1
+E100|Doll with Cradle|Girl|Toy|140|0
+E100|Pink Baby Blanket|Girl|Clothes|120|0
+E100|Unicorn Plush Toy|Girl|Toy|130|0
+E100|Blue Romper|Boy|Clothes|100|0
+E100|Baby Shoes (Blue)|Boy|Clothes|85|0
+E100|Dinosaur Onesie|Boy|Clothes|115|0
+E100|Sports-Themed Blanket|Boy|Clothes|130|0
+E100|Toy Car|Boy|Toy|120|0
+E100|Football Plush|Boy|Toy|90|0
+E100|Robot Toy|Boy|Toy|150|0
+E100|Train Set|Boy|Toy|160|0

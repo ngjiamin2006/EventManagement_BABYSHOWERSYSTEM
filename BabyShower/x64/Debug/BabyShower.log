@@ -1,0 +1,33 @@
+﻿  BabyShower.cpp
+  EventBooking.cpp
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\EventBooking.cpp(68,33): warning C4101: 'e': unreferenced local variable
+  EventMonitoring.cpp
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\EventMonitoring.cpp(345,43): warning C4267: '+=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\EventMonitoring.cpp(473,46): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\EventMonitoring.cpp(521,43): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\EventMonitoring.cpp(581,46): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  EventRegistration.cpp
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\EventRegistration.cpp(697,19): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\EventRegistration.cpp(805,82): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\EventRegistration.cpp(832,36): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  GiftRegistration.cpp
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\GiftRegistration.cpp(381,31): warning C4267: 'argument': conversion from 'size_t' to '_Ty', possible loss of data
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\GiftRegistration.cpp(381,31): warning C4267:         with
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\GiftRegistration.cpp(381,31): warning C4267:         [
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\GiftRegistration.cpp(381,31): warning C4267:             _Ty=int
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\GiftRegistration.cpp(381,31): warning C4267:         ]
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\GiftRegistration.cpp(452,31): warning C4267: 'argument': conversion from 'size_t' to '_Ty', possible loss of data
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\GiftRegistration.cpp(452,31): warning C4267:         with
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\GiftRegistration.cpp(452,31): warning C4267:         [
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\GiftRegistration.cpp(452,31): warning C4267:             _Ty=int
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\GiftRegistration.cpp(452,31): warning C4267:         ]
+  Payment.cpp
+  main.cpp
+C:\Users\User\Downloads\BabyShower (1)\BabyShower\BabyShower\EventMarketing.h(49,19): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+  report.cpp
+  Utils.cpp
+  Generating Code...
+  LINK : C:\Users\User\Downloads\BabyShower (1)\BabyShower\x64\Debug\BabyShower.exe not found or not built by the last incremental link; performing full link
+  BabyShower.vcxproj -> C:\Users\User\Downloads\BabyShower (1)\BabyShower\x64\Debug\BabyShower.exe

@@ -1,0 +1,12 @@
+EventID:E103|Date:2025-08-27|Venue:Golden Leaf Garden|VenuePrice:2500|LogisticsTotal:1050|TotalPaid:3550|Method:E-Wallet
+ParticipantsCost:0|EventID:E103
+EventID:E104|Date:2025-08-25|Venue:Rose Garden Banquet Hall|VenuePrice:5000|LogisticsTotal:850|TotalPaid:5850|Method:E-Wallet
+EventID:E105|Date:2025-08-22|Venue:The Blossom Event Space|VenuePrice:3500|LogisticsTotal:1900|TotalPaid:5400|Method:Online Banking
+EventID:E106|Date:2025-08-30|Venue:Sunset Pavilion|VenuePrice:4000|LogisticsTotal:500|TotalPaid:4500|Method:E-Wallet
+EventID:E107|Date:2025-08-26|Venue:Cozy Nest Cafe (Private Room)|VenuePrice:3900|LogisticsTotal:1000|TotalPaid:4900|Method:E-Wallet
+EventID:E001|Date:2025-08-24|Venue:Rose Garden Banquet Hall|VenuePrice:5000|LogisticsTotal:500|TotalPaid:5500|Method:E-Wallet
+EventID:E002|Date:2025-08-24|Venue:Rose Garden Banquet Hall|VenuePrice:5000|LogisticsTotal:500|TotalPaid:5500|Method:E-Wallet
+EventID:E003|Date:2025-08-23|Venue:Dreamy Days Event Lounge|VenuePrice:6200|LogisticsTotal:2200|TotalPaid:8400|Method:Credit Card
+EventID:E001|Date:2025-08-20|Venue:Botanical Garden Pavilion|VenuePrice:4800|LogisticsTotal:2330|TotalPaid:7130|Method:E-Wallet
+EventID:E002|Date:2025-08-24|Venue:Serene Sky Rooftop|VenuePrice:4010|LogisticsTotal:2430|TotalPaid:6440|Method:Online Banking
+EventID:E003|Date:2025-08-30|Venue:Rose Garden Banquet Hall|VenuePrice:5000|LogisticsTotal:1000|TotalPaid:6000|Method:Online Banking

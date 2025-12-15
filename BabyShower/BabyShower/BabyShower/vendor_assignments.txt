@@ -1,0 +1,55 @@
+=== EVENT: 2025-08-27 at Golden Leaf Garden ===
+decoration,Theme Masters,thememasters@gmail.com | +60-13-444-5555,420
+photography,Event Lens,eventlens@gmail.com | +60-14-999-0000,280
+TOTAL: RM3550
+---
+=== EVENT: 2025-08-25 at Rose Garden Banquet Hall ===
+photography,Pro Photography,prophotography@gmail.com | +60-14-111-2222,350
+TOTAL: RM5850
+---
+=== EVENT: 2025-08-22 at The Blossom Event Space ===
+catering,Elite Catering Co.,elitecateringco@gmail.com | +60-12-345-6789,500
+decoration,Elegant Decorations,elegantdecorations@gmail.com | +60-13-111-2222,400
+photography,Quick Snap,quicksnap@gmail.com | +60-14-333-4444,200
+transport,Luxury Rides,luxuryrides@gmail.com | +60-15-333-4444,300
+TOTAL: RM5400
+---
+=== EVENT: 2025-08-30 at Sunset Pavilion ===
+TOTAL: RM4500
+---
+=== EVENT: 2025-08-26 at Cozy Nest Cafe (Private Room) ===
+catering,Elite Catering Co.,elitecateringco@gmail.com | +60-12-345-6789,500
+TOTAL: RM4900
+---
+=== EVENT: 2025-08-24 at Rose Garden Banquet Hall ===
+catering,Elite Catering Co.,elitecateringco@gmail.com | +60-12-345-6789,500
+TOTAL: RM5500
+---
+=== EVENT: 2025-08-24 at Rose Garden Banquet Hall ===
+TOTAL: RM5500
+---
+=== EVENT: 2025-08-23 at Dreamy Days Event Lounge ===
+catering,Elite Catering Co.,elitecateringco@gmail.com | +60-12-345-6789,500
+decoration,Luxury Events Decor,luxuryeventsdecor@gmail.com | +60-13-999-1111,550
+photography,Pro Photography,prophotography@gmail.com | +60-14-111-2222,350
+transport,Luxury Rides,luxuryrides@gmail.com | +60-15-333-4444,300
+TOTAL: RM8400
+---
+=== EVENT: 2025-08-20 at Botanical Garden Pavilion ===
+catering,Elite Catering Co.,elitecateringco@gmail.com | +60-12-345-6789,500
+decoration,Luxury Events Decor,luxuryeventsdecor@gmail.com | +60-13-999-1111,550
+photography,Wedding Shots Studio,weddingshotsstudio@gmail.com | +60-14-555-6666,480
+transport,Luxury Rides,luxuryrides@gmail.com | +60-15-333-4444,300
+TOTAL: RM7130
+---
+=== EVENT: 2025-08-24 at Serene Sky Rooftop ===
+catering,Royal Feast,royalfeast@gmail.com | +60-12-555-6666,600
+decoration,Luxury Events Decor,luxuryeventsdecor@gmail.com | +60-13-999-1111,550
+photography,Wedding Shots Studio,weddingshotsstudio@gmail.com | +60-14-555-6666,480
+transport,Luxury Rides,luxuryrides@gmail.com | +60-15-333-4444,300
+TOTAL: RM6440
+---
+=== EVENT: 2025-08-30 at Rose Garden Banquet Hall ===
+catering,Elite Catering Co.,elitecateringco@gmail.com | +60-12-345-6789,500
+TOTAL: RM6000
+---

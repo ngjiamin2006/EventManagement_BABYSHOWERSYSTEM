@@ -1,0 +1,36 @@
+1 "Elite Catering Co." "catering" "elitecateringco@gmail.com | +60-12-345-6789" 500.0 5
+2 "Budget Meals" "catering" "budgetmeals@gmail.com | +60-12-222-3333" 300.0 3
+3 "Spice Garden Catering" "catering" "spicegardencatering@gmail.com | +60-12-111-4444" 450.0 4
+4 "Royal Feast" "catering" "royalfeast@gmail.com | +60-12-555-6666" 600.0 5
+5 "Quick Bites" "catering" "quickbites@gmail.com | +60-12-777-8888" 250.0 3
+6 "Gourmet Express" "catering" "gourmetexpress@gmail.com | +60-12-999-0000" 400.0 4
+
+10 "Elegant Decorations" "decoration" "elegantdecorations@gmail.com | +60-13-111-2222" 400.0 4
+11 "Simple Decor" "decoration" "simpledecor@gmail.com | +60-13-333-4444" 200.0 3
+12 "Floral Fantasy" "decoration" "floralfantasy@gmail.com | +60-13-555-6666" 350.0 4
+13 "Balloon Paradise" "decoration" "balloonparadise@gmail.com | +60-13-777-8888" 180.0 3
+14 "Luxury Events Decor" "decoration" "luxuryeventsdecor@gmail.com | +60-13-999-1111" 550.0 5
+15 "Creative Corners" "decoration" "creativecorners@gmail.com | +60-13-222-3333" 280.0 3
+16 "Theme Masters" "decoration" "thememasters@gmail.com | +60-13-444-5555" 420.0 4
+
+20 "Pro Photography" "photography" "prophotography@gmail.com | +60-14-111-2222" 350.0 5
+21 "Quick Snap" "photography" "quicksnap@gmail.com | +60-14-333-4444" 200.0 3
+22 "Wedding Shots Studio" "photography" "weddingshotsstudio@gmail.com | +60-14-555-6666" 480.0 5
+23 "Candid Moments" "photography" "candidmoments@gmail.com | +60-14-777-8888" 320.0 4
+24 "Event Lens" "photography" "eventlens@gmail.com | +60-14-999-0000" 280.0 3
+25 "Artistic Vision" "photography" "artisticvision@gmail.com | +60-14-222-3333" 420.0 4
+26 "Digital Dreams" "photography" "digitaldreams@gmail.com | +60-14-444-5555" 380.0 4
+
+30 "City Transport" "transport" "citytransport@gmail.com | +60-15-111-2222" 150.0 4
+31 "Luxury Rides" "transport" "luxuryrides@gmail.com | +60-15-333-4444" 300.0 5
+32 "Budget Shuttle" "transport" "budgetshuttle@gmail.com | +60-15-555-6666" 120.0 3
+33 "VIP Transport" "transport" "viptransport@gmail.com | +60-15-777-8888" 250.0 4
+34 "Green Travel" "transport" "greentravel@gmail.com | +60-15-999-0000" 100.0 3
+35 "Executive Cars" "transport" "executivecars@gmail.com | +60-15-222-3333" 280.0 4
+
+40 "AV Equipment Pro" "equipment" "avequipmentpro@gmail.com | +60-16-111-2222" 300.0 5
+41 "Sound & Vision" "equipment" "soundvision@gmail.com | +60-16-333-4444" 250.0 4
+42 "Tech Solutions" "equipment" "techsolutions@gmail.com | +60-16-555-6666" 350.0 4
+43 "Basic AV Rental" "equipment" "basicavrental@gmail.com | +60-16-777-8888" 180.0 3
+44 "Premium Audio" "equipment" "premiumaudio@gmail.com | +60-16-999-0000" 400.0 5
+45 "Event Tech Hub" "equipment" "eventtechhub@gmail.com | +60-16-222-3333" 320.0 4
